@@ -1,9 +1,9 @@
 {
   "cover": "resources/cover.png",
   "screenshots": [],
-  "longDescription": "",
+  "longDescription": "Shows how many GitHub Copilot premium requests you have left this month, right on a key.\n\n- Remaining (or used) percentage, a progress bar and requests used/total or days until reset\n- Green, amber and red at warn and critical levels you choose\n- Press the key to refresh now, or let it refresh every N minutes\n- Works with personal accounts (billing API, needs a fine-grained token with Account permissions: Plan = Read-only) and enterprise-managed accounts (Copilot quota endpoint)\n\nUnofficial plugin, not affiliated with GitHub.",
   "deviceTypes": [
     "deck"
   ],
-  "tags": []
+  "tags": ["ai", "github", "copilot", "usage", "monitoring"]
 }
