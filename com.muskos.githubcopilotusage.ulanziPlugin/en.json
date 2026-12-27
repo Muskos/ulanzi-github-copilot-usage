@@ -1,0 +1,8 @@
+{
+  "Name": "GitHub Copilot Usage",
+  "Description": "Shows your remaining GitHub Copilot premium requests on a key. Press to refresh.",
+  "Actions": [
+    { "Name": "Copilot Usage", "Tooltip": "Shows remaining GitHub Copilot premium requests. Press to refresh." }
+  ],
+  "Localization": {}
+}

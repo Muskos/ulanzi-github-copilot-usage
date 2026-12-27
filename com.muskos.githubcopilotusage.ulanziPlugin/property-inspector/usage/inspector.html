@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <title>Copilot Usage</title>
+  <link rel="stylesheet" href="../../libs/css/uspi.css">
+  <style>
+    html, body { background: transparent; }
+    .hint { font-size: 11px; opacity: .7; margin: 2px 0 10px; line-height: 1.4; }
+    #status { font-size: 11px; margin: 6px 0; min-height: 14px; }
+    details { margin-top: 8px; font-size: 11px; opacity: .85; line-height: 1.5; }
+    .custom-only { display: none; }
+  </style>
+</head>
+<body>
+  <div class="uspi-wrapper">
+    <div id="status">Connecting to Ulanzi Studio...</div>
+    <form id="property-inspector">
+
+      <div class="uspi-item">
+        <div class="uspi-item-label" data-localize>Account type</div>
+        <select class="uspi-item-value select" name="source">
+          <option value="auto" data-localize>Auto</option>
+          <option value="billing" data-localize>Personal</option>
+          <option value="copilot" data-localize>Enterprise / managed</option>
+        </select>
+      </div>
+      <div class="uspi-item">
+        <div class="uspi-item-label" data-localize>GitHub username</div>
+        <input class="uspi-item-value" name="username" type="text" autocomplete="off" spellcheck="false" placeholder="octocat">
+      </div>
+      <div class="uspi-item">
+        <div class="uspi-item-label" data-localize>Token</div>
+        <input class="uspi-item-value" name="token" type="password" autocomplete="off" placeholder="github_pat_...">
+      </div>
+      <div class="hint" data-localize>Stored in Ulanzi Studio settings on this computer.</div>
+
+      <div class="uspi-item custom-only" id="planRow">
+        <div class="uspi-item-label" data-localize>Plan</div>
+        <select class="uspi-item-value select" name="plan" id="plan">
+          <option value="free">Free (50)</option>
+          <option value="pro" selected>Pro (300)</option>
+          <option value="proplus">Pro+ (1500)</option>
+          <option value="business">Business (300)</option>
+          <option value="enterprise">Enterprise (1000)</option>
+          <option value="custom" data-localize>Custom</option>
+        </select>
+      </div>
+      <div class="uspi-item custom-only" id="customRow">
+        <div class="uspi-item-label" data-localize>Monthly requests</div>
+        <input class="uspi-item-value" name="customAllowance" type="number" min="1" value="300">
+      </div>
+
+      <div class="uspi-item">
+        <div class="uspi-item-label" data-localize>Refresh (min)</div>
+        <input class="uspi-item-value" name="refreshMinutes" type="number" min="1" max="1440" value="15">
+      </div>
+      <div class="uspi-item">
+        <div class="uspi-item-label" data-localize>Warn below %</div>
+        <input class="uspi-item-value" name="warnBelow" type="number" min="0" max="100" value="30">
+      </div>
+      <div class="uspi-item">
+        <div class="uspi-item-label" data-localize>Critical below %</div>
+        <input class="uspi-item-value" name="criticalBelow" type="number" min="0" max="100" value="10">
+      </div>
+
+      <div class="uspi-item">
+        <div class="uspi-item-label" data-localize>Show</div>
+        <select class="uspi-item-value select" name="displayMode">
+          <option value="remaining" data-localize>Remaining %</option>
+          <option value="used" data-localize>Used %</option>
+        </select>
+      </div>
+      <div class="uspi-item">
+        <div class="uspi-item-label" data-localize>Second line</div>
+        <select class="uspi-item-value select" name="secondary">
+          <option value="counts" data-localize>Requests used/total</option>
+          <option value="reset" data-localize>Days to reset</option>
+          <option value="none" data-localize>None</option>
+        </select>
+      </div>
+    </form>
+    <details>
+      <summary data-localize>Help</summary>
+      Press the key to refresh now. Warn/Critical compare against the <b>remaining</b> percentage.<br>
+      Username and plan are only needed for Personal accounts; otherwise your allowance comes from Copilot itself.<br>
+      Token: GitHub - Settings - Developer settings - Fine-grained tokens, resource owner = your account, Account permissions: Plan = Read-only.
+    </details>
+  </div>
+
+  <script src="../../libs/js/constants.js"></script>
+  <script src="../../libs/js/eventEmitter.js"></script>
+  <script src="../../libs/js/timers.js"></script>
+  <script src="../../libs/js/utils.js"></script>
+  <script src="../../libs/js/ulanziApi.js"></script>
+  <script src="./inspector.js"></script>
+</body>
+</html>

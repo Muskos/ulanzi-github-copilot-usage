@@ -1,0 +1,25 @@
+{
+  "Name": "GitHub Copilot 用量",
+  "Description": "在按键上显示 GitHub Copilot 高级请求剩余量，按下即可刷新。",
+  "Actions": [
+    { "Name": "Copilot 用量", "Tooltip": "显示 GitHub Copilot 高级请求剩余量，按下刷新。" }
+  ],
+  "Localization": {
+    "GitHub username": "GitHub 用户名",
+    "Token": "令牌",
+    "Plan": "套餐",
+    "Custom": "自定义",
+    "Monthly requests": "每月请求数",
+    "Refresh (min)": "刷新间隔（分钟）",
+    "Warn below %": "低于 % 警告",
+    "Critical below %": "低于 % 严重",
+    "Show": "显示",
+    "Remaining %": "剩余 %",
+    "Used %": "已用 %",
+    "Second line": "第二行",
+    "Requests used/total": "已用/总数",
+    "Days to reset": "距重置天数",
+    "None": "无",
+    "Help": "帮助"
+  }
+}

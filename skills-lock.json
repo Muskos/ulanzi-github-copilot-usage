@@ -1,0 +1,13 @@
+{
+  "skills": {
+    "ulanzi-plugin": {
+      "commit": "5a311a080e1df29644b4c358f0af2986fb476f00",
+      "computedHash": "697a7b544d88ee6da98f9a01f9394acafb8c6dc04c88cdb50c30c86e77b23836",
+      "ref": "skill",
+      "skillPath": "SKILL.md",
+      "source": "UlanziTechnology/ulanzi-plugin-skill",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
