@@ -3,7 +3,7 @@
   "Description": "Shows your remaining GitHub Copilot premium requests on a key. Press to refresh.",
   "Detail": "Displays the percentage of your monthly GitHub Copilot premium requests left (or used) as a ring gauge, with request counts or days until reset. Colors change at configurable warning and critical levels. Refreshes automatically and on key press. Needs your GitHub username and a fine-grained token with the read-only Plan account permission.",
   "Author": "Muskos",
-  "Version": "1.0.1",
+  "Version": "1.0.2",
   "Icon": "assets/icons/icon.png",
   "Category": "AI",
   "CategoryIcon": "assets/icons/categoryIcon.png",
